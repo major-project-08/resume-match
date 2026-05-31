@@ -49,7 +49,7 @@ The **ATS Resume Analyzer** is an AI-powered tool designed to help job seekers i
 4. Run the Streamlit app:
 
    ```bash
-   streamlit run app.py
+   python -m streamlit run app.py
    ```
 
 ## How to Use
